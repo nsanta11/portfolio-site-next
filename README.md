@@ -1,3 +1,9 @@
+# Nicole Santarsiero Portfolio Site
+
+My personal web development portfolio showcasing my projects, skills, and creativity as a Full-Stack Web Developer.
+
+<img width="1487" height="836" alt="Screenshot 2026-12-10 at 3 06 23 PM" src="https://github.com/user-attachments/assets/8bf8dc08-c138-4903-806f-eeb74c6d4ced" />
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
