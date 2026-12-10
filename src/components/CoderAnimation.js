@@ -36,7 +36,7 @@ export default function CoderAnimation() {
         <div
           className="poster__inner"
           style={{
-            backgroundImage: 'url("/img/hero_collage.jpg")',  
+            backgroundImage: 'url("/img/hero_collage-update.jpg")',  
             opacity: 0.8
           }}
         ></div>

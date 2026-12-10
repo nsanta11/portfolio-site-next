@@ -72,8 +72,11 @@ h2 {
 
 /* "Recent Projects": larger heading with a short, clean rule beneath it */
 #my-work {
-	font-size: 40px;
-	letter-spacing: 0.01em;
+	font-size: 54px;
+	font-family: var(--font-fraunces), Georgia, serif;
+	font-style: italic;
+	font-weight: 900;
+	letter-spacing: -0.02em;
 	/* background: linear-gradient(var(--color-text), var(--color-text)) bottom center / 56px 3px no-repeat; */
 }
 
@@ -213,11 +216,22 @@ header.frame {
 	grid-area: title;
 	font-size: 72px;
 	font-weight: 500;
-	line-height: 1;
+	line-height: 1.1;
 	margin: 12px 0;
 	transform: scale(1.03);
 	opacity: 0;
+	margin: 0;
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-style: italic;
+    font-weight: 900;
+    font-size: 6em;
+    /* line-height: 0.92; */
+    letter-spacing: -0.02em;
+    color: var(--paper);
+    width: fit-content;
+    max-width: 100%;
 }
+
 
 .title {
 	padding: var(--page-padding);
