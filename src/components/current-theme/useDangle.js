@@ -10,7 +10,7 @@ const EASE = 0.12; // 0-1, lower = floatier scroll follow
 const SPRING = 0.06; // pull back toward rest after a drag
 const DAMPING = 0.9; // 0-1, lower = less swing after release
 
-export default function useDangle(spiderRef, threadRef, { maxDrop = MAX_DROP, dropPerScroll = DROP_PER_SCROLL } = {}) {
+export default function useDangle(spiderRef, threadRef, { maxDrop = MAX_DROP, dropPerScroll = DROP_PER_SCROLL, draggable = true } = {}) {
   useEffect(() => {
     const el = spiderRef.current;
     const thread = threadRef.current;
@@ -106,10 +106,12 @@ export default function useDangle(spiderRef, threadRef, { maxDrop = MAX_DROP, dr
     render();
     window.addEventListener("scroll", kick, { passive: true });
     window.addEventListener("resize", kick);
-    el.addEventListener("pointerdown", onDown);
-    el.addEventListener("pointermove", onMove);
-    el.addEventListener("pointerup", onUp);
-    el.addEventListener("pointercancel", onUp);
+    if (draggable) {
+      el.addEventListener("pointerdown", onDown);
+      el.addEventListener("pointermove", onMove);
+      el.addEventListener("pointerup", onUp);
+      el.addEventListener("pointercancel", onUp);
+    }
     return () => {
       window.removeEventListener("scroll", kick);
       window.removeEventListener("resize", kick);
@@ -119,5 +121,5 @@ export default function useDangle(spiderRef, threadRef, { maxDrop = MAX_DROP, dr
       el.removeEventListener("pointercancel", onUp);
       cancelAnimationFrame(frame);
     };
-  }, [spiderRef, threadRef, maxDrop, dropPerScroll]);
+  }, [spiderRef, threadRef, maxDrop, dropPerScroll, draggable]);
 }
